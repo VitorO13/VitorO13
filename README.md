@@ -5,8 +5,6 @@
 
 - 🌱 Learning about database architecture, APIs, and Frameworks.
 
-- ⚡ Fun fact: Java with Spring Boot — the best programming language and framework combination ever made!
-
 - 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/vitor-de-oliveira-dias-bb22982a1/) | vitoroli412@gmail.com
 
 ### 💻 My Stack
